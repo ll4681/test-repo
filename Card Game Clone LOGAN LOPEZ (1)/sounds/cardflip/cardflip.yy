@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"cardflip",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.1509297,
+  "exportDir":"",
+  "name":"cardflip",
+  "parent":{
+    "name":"Card Game Clone LOGAN LOPEZ (1)",
+    "path":"Card Game Clone LOGAN LOPEZ (1).yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"cardflip.wav",
+  "volume":0.68,
+}

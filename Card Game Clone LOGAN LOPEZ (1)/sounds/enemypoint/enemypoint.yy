@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"enemypoint",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.44664398,
+  "exportDir":"",
+  "name":"enemypoint",
+  "parent":{
+    "name":"Card Game Clone LOGAN LOPEZ (1)",
+    "path":"Card Game Clone LOGAN LOPEZ (1).yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"enemypoint.wav",
+  "volume":1.0,
+}

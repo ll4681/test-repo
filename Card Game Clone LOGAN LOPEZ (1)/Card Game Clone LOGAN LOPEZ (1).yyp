@@ -1,0 +1,45 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Card Game Clone LOGAN LOPEZ (1)",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.14.2.213",
+  },
+  "name":"Card Game Clone LOGAN LOPEZ (1)",
+  "resources":[
+    {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"Card","path":"objects/Card/Card.yy",},},
+    {"id":{"name":"Manager","path":"objects/Manager/Manager.yy",},},
+    {"id":{"name":"Score_Manager","path":"objects/Score_Manager/Score_Manager.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"cardflip","path":"sounds/cardflip/cardflip.yy",},},
+    {"id":{"name":"enemypoint","path":"sounds/enemypoint/enemypoint.yy",},},
+    {"id":{"name":"pointup","path":"sounds/pointup/pointup.yy",},},
+    {"id":{"name":"background_sprite","path":"sprites/background_sprite/background_sprite.yy",},},
+    {"id":{"name":"spr_card","path":"sprites/spr_card/spr_card.yy",},},
+    {"id":{"name":"spr_paper","path":"sprites/spr_paper/spr_paper.yy",},},
+    {"id":{"name":"spr_rock","path":"sprites/spr_rock/spr_rock.yy",},},
+    {"id":{"name":"spr_scissors","path":"sprites/spr_scissors/spr_scissors.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
